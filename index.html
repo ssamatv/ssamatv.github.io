@@ -12,10 +12,11 @@
     .book-card { margin: 28px 0; padding: 26px; border-radius: 18px; background: linear-gradient(135deg, #fff5f8 0%, #f5f0ff 100%); border: 2px solid #e7dcff; }
     .book-card h2 { margin: 0 0 8px; font-size: 1.38rem; color: #3a1f6e; }
     .book-card p { margin: 0 0 18px; font-size: 1rem; color: #4a3f68; }
-    .badge { display: inline-block; margin-left: 10px; padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; background: #fff0d6; color: #8a4b00; }
+    .book-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     .links { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; }
     a.btn { display: inline-block; padding: 12px 20px; border-radius: 12px; text-decoration: none; font-weight: 600; background: #4f2d96; color: #fff; }
     a.btn.cta { background: #e93d78; }
+    a.btn.amazon { background: #ff9900; color: #1f1600; }
     a.btn.alt { background: #eef1ff; color: #3a1f6e; }
     footer { margin-top: 32px; font-size: 0.9rem; color: #6c6486; border-top: 1px solid #eee; padding-top: 16px; }
   </style>
@@ -27,9 +28,11 @@
 
     <section class="book-card">
       <h2>Official Ssama TV Kids Coloring &amp; Counting Book (Ages 3&ndash;7)</h2>
-      <p>26 printable pages (US Letter 8.5&Prime; &times; 11&Prime;, 300 DPI) featuring bold toddler-friendly lines, exact 1-to-1 mini Color Examples on every hero page, a full-color 10-hero Reference Guide, numbers 1&ndash;10 tracing, happy shapes &amp; a Super Artist trophy certificate!</p>
-      <a class="btn cta" href="https://ssamatv.gumroad.com/l/coloring-book" target="_blank" rel="noopener">Get Printable PDF ($5.99)</a>
-      <span class="badge">Amazon Paperback (50 Pages &mdash; In Review)</span>
+      <p>Available as a <strong>50-page Amazon Paperback</strong> (single-sided 8.5&Prime; &times; 11&Prime;, safe for markers &amp; crayons) or a <strong>26-page printable PDF</strong> (US Letter 8.5&Prime; &times; 11&Prime;, 300 DPI) with bold toddler-friendly lines, exact 1-to-1 mini Color Examples on every hero page, a full-color 10-hero Reference Guide, numbers 1&ndash;10 tracing, happy shapes &amp; a Super Artist trophy certificate!</p>
+      <div class="book-actions">
+        <a class="btn amazon" href="https://www.amazon.com/dp/B0HYFGLM6P" target="_blank" rel="noopener">Buy Paperback on Amazon ($8.99)</a>
+        <a class="btn cta" href="https://ssamatv.gumroad.com/l/coloring-book" target="_blank" rel="noopener">Get Printable PDF ($5.99)</a>
+      </div>
     </section>
 
     <div class="links">
